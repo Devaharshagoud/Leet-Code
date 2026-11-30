@@ -21,6 +21,7 @@
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Devaharshagoud/Leet-Code/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0148-sort-list](https://github.com/Devaharshagoud/Leet-Code/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Devaharshagoud/Leet-Code/tree/master/0169-majority-element) |
+| [0190-reverse-bits](https://github.com/Devaharshagoud/Leet-Code/tree/master/0190-reverse-bits) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -58,4 +59,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Devaharshagoud/Leet-Code/tree/master/0169-majority-element) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0190-reverse-bits](https://github.com/Devaharshagoud/Leet-Code/tree/master/0190-reverse-bits) |
 <!---LeetCode Topics End-->
