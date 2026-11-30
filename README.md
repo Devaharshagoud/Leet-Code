@@ -17,6 +17,7 @@
 | ------- |
 | [0053-maximum-subarray](https://github.com/Devaharshagoud/Leet-Code/tree/master/0053-maximum-subarray) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Devaharshagoud/Leet-Code/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0148-sort-list](https://github.com/Devaharshagoud/Leet-Code/tree/master/0148-sort-list) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -29,4 +30,20 @@
 |  |
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Devaharshagoud/Leet-Code/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+## Linked List
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/Devaharshagoud/Leet-Code/tree/master/0148-sort-list) |
+## Two Pointers
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/Devaharshagoud/Leet-Code/tree/master/0148-sort-list) |
+## Sorting
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/Devaharshagoud/Leet-Code/tree/master/0148-sort-list) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/Devaharshagoud/Leet-Code/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
