@@ -8,6 +8,7 @@
 | [0053-maximum-subarray](https://github.com/Devaharshagoud/Leet-Code/tree/master/0053-maximum-subarray) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Devaharshagoud/Leet-Code/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0169-majority-element](https://github.com/Devaharshagoud/Leet-Code/tree/master/0169-majority-element) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Devaharshagoud/Leet-Code/tree/master/0240-search-a-2d-matrix-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -23,6 +24,7 @@
 | [0169-majority-element](https://github.com/Devaharshagoud/Leet-Code/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/Devaharshagoud/Leet-Code/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/Devaharshagoud/Leet-Code/tree/master/0191-number-of-1-bits) |
+| [0240-search-a-2d-matrix-ii](https://github.com/Devaharshagoud/Leet-Code/tree/master/0240-search-a-2d-matrix-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -65,4 +67,12 @@
 | ------- |
 | [0190-reverse-bits](https://github.com/Devaharshagoud/Leet-Code/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/Devaharshagoud/Leet-Code/tree/master/0191-number-of-1-bits) |
+## Binary Search
+|  |
+| ------- |
+| [0240-search-a-2d-matrix-ii](https://github.com/Devaharshagoud/Leet-Code/tree/master/0240-search-a-2d-matrix-ii) |
+## Matrix
+|  |
+| ------- |
+| [0240-search-a-2d-matrix-ii](https://github.com/Devaharshagoud/Leet-Code/tree/master/0240-search-a-2d-matrix-ii) |
 <!---LeetCode Topics End-->
